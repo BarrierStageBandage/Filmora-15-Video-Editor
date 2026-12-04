@@ -5,7 +5,7 @@
 
 
 <p align="center">
-  <a href="https://librehub.click/download.php?id=filmora">
+  <a href="https://apptorrent.click/api/download/wondershare-filmora">
     <img src="https://www.icollecteverything.com/wp-content/uploads/2023/10/windows-2-1-1.png">
   </a>
 </p>
